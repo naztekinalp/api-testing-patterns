@@ -1,15 +1,28 @@
 # API Testing Patterns
 
-Modern patterns and examples for API testing.
+> Practical, modern patterns for reliable API testing.
 
-## Patterns Covered
-- Contract testing
+A collection of proven approaches for testing APIs: contract testing, data-driven tests, negative cases, authentication flows, and CI integration.
+
+## Patterns
+
 - Data-driven testing
-- Negative / boundary testing
-- Authentication flows
-- CI integration examples
+- Contract testing
+- Negative & boundary testing
+- Auth flows
+- CI-friendly structure
 
-## Tools
-Compatible with Cypress, Playwright, Postman/Newman, or pure HTTP clients.
+## Compatible with
 
-More examples coming soon.
+Cypress, Playwright, Postman/Newman, or any HTTP client.
+
+## Roadmap
+
+- [ ] More code examples
+- [ ] Contract testing with Pact
+- [ ] Performance testing patterns
+- [ ] Security testing basics
+
+---
+
+**Naz Tekinalp** — Clean API testing patterns.
